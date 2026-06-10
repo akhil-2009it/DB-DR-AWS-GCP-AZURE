@@ -1,0 +1,11 @@
+project_id       = "your-gcp-project"
+primary_region   = "us-central1"
+dr_region        = "us-east1"
+cluster_name     = "mongodb-prod"
+machine_type     = "n2-highmem-16"
+node_count       = 3
+backup_bucket    = "company-mongodb-backup-gcp"
+alert_email      = "dba-oncall@company.com"
+admin_password   = "CHANGE_ME"
+replication_key  = "CHANGE_ME"
+ssh_public_key   = "ssh-rsa AAAA..."

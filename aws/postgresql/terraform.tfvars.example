@@ -1,0 +1,12 @@
+cluster_name          = "pg-prod"
+primary_region        = "us-east-1"
+dr_region             = "us-west-2"
+pg_version            = "16"
+instance_type         = "r6i.4xlarge"
+node_count            = 3
+key_name              = "your-key-pair"
+backup_bucket_primary = "company-pg-backup-primary"
+backup_bucket_dr      = "company-pg-backup-dr"
+alert_email           = "dba-oncall@company.com"
+postgres_password     = "CHANGE_ME"
+replication_password  = "CHANGE_ME_REPL"

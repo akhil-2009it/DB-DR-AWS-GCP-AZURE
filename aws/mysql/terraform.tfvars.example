@@ -1,0 +1,15 @@
+cluster_name          = "mysql-prod"
+environment           = "production"
+primary_region        = "us-east-1"
+dr_region             = "us-west-2"
+mysql_version         = "8.0"
+instance_type         = "r6i.4xlarge"
+node_count            = 3
+data_disk_size_gb     = 500
+key_name              = "your-key-pair-name"
+allowed_cidr_blocks   = ["10.0.0.0/8"]
+backup_bucket_primary = "company-mysql-backup-primary-prod"
+backup_bucket_dr      = "company-mysql-backup-dr-prod"
+alert_email           = "dba-oncall@company.com"
+root_password         = "CHANGE_ME_STRONG_PASSWORD"
+replication_password  = "CHANGE_ME_REPL_PASSWORD"

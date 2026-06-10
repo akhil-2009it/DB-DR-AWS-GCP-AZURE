@@ -1,0 +1,11 @@
+subscription_id      = "your-azure-sub-id"
+primary_location     = "eastus"
+dr_location          = "westus2"
+cluster_name         = "pg-prod"
+vm_size              = "Standard_E16s_v3"
+node_count           = 3
+backup_storage_account = "companypgbkpsa"
+alert_email          = "dba-oncall@company.com"
+postgres_password    = "CHANGE_ME"
+replication_password = "CHANGE_ME"
+admin_ssh_key        = "ssh-rsa AAAA..."

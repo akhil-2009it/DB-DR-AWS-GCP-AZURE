@@ -1,0 +1,28 @@
+# Local git ignore for DB-DR-AWS-GCP-AZURE
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDEs and editors
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.backup
+.terraform.lock.hcl
+*.tfvars
+*.tfvars.json
+tfplan
+*.tfplan
+
+# Secrets
+*.pem
+*.key
+*.p12
+credentials*
+secrets*

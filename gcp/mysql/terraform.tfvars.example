@@ -1,0 +1,11 @@
+project_id            = "your-gcp-project"
+primary_region        = "us-central1"
+dr_region             = "us-east1"
+cluster_name          = "mysql-prod"
+machine_type          = "n2-highmem-16"
+node_count            = 3
+backup_bucket         = "company-mysql-backup-gcp"
+alert_email           = "dba-oncall@company.com"
+root_password         = "CHANGE_ME"
+replication_password  = "CHANGE_ME_REPL"
+ssh_public_key        = "ssh-rsa AAAA..."

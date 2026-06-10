@@ -1,0 +1,16 @@
+#!/bin/bash
+set -euo pipefail
+apt-get update -qq && apt-get install -y etcd
+NODE_IP=$(hostname -I | awk '{print $1}')
+systemctl stop etcd || true
+cat > /etc/default/etcd << ETCDCFG
+ETCD_NAME=${cluster_name}-etcd-${node_index}
+ETCD_DATA_DIR=/var/lib/etcd
+ETCD_LISTEN_CLIENT_URLS=http://0.0.0.0:2379
+ETCD_ADVERTISE_CLIENT_URLS=http://$NODE_IP:2379
+ETCD_LISTEN_PEER_URLS=http://0.0.0.0:2380
+ETCD_INITIAL_ADVERTISE_PEER_URLS=http://$NODE_IP:2380
+ETCD_INITIAL_CLUSTER_TOKEN=${cluster_name}-etcd
+ETCD_INITIAL_CLUSTER_STATE=new
+ETCDCFG
+systemctl enable etcd && systemctl start etcd

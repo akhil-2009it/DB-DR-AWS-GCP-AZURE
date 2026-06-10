@@ -1,0 +1,12 @@
+cluster_name          = "mongodb-prod"
+primary_region        = "us-east-1"
+dr_region             = "us-west-2"
+mongodb_version       = "7.0"
+instance_type         = "r6i.4xlarge"
+node_count            = 3
+key_name              = "your-key-pair"
+backup_bucket_primary = "company-mongodb-backup-primary"
+backup_bucket_dr      = "company-mongodb-backup-dr"
+alert_email           = "dba-oncall@company.com"
+admin_password        = "CHANGE_ME"
+replication_key       = "CHANGE_ME_RANDOM_STRING"
